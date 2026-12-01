@@ -1,0 +1,27 @@
+# Large data and outputs
+forecast_results/
+Scaled/
+*.zarr/
+*.nc
+*.out
+ML_Training/Output_Files/
+
+# Old / backup code
+Unneeded Code-Ensemble_Forecasting/
+ML_Functions/Backup_Code/
+
+# Model weights and pickles (files already on GitHub stay tracked)
+*.pth
+*.pkl
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Extra exclusions
+Old_Models/
+*.zip
+hydrograph_grid_Conditional.png
+function_analysis_report.txt
+project_structure.txt
