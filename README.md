@@ -26,9 +26,8 @@ These methods successfully predict temporal properties of 10-day hydrographs (e.
 ## Installation
 
 ```bash
-git clone https://github.com/KarRups/Ensemble_Forecasting.git
-cd Ensemble_Forecasting
-pip install -r requirements.txt
+git clone https://github.com/kruparell/Ensemble_Forecasting-Rollout-and-Diffusion.git
+cd Ensemble_Forecasting-Rollout-and-Diffusion
 ```
 
 ### Requirements
@@ -135,9 +134,10 @@ This project uses the following dataset:
 
 Due to data size, meteorological and discharge data are not included in this repository. You will need to:
 
-2. Download CARAVAN basin data: [link to CARAVAN]
-3. Set up your data directory structure (see `DATA_SETUP.md`)
-4. Update paths in `config.py` to point to your data location
+1. Download CARAVAN basin data: [Caravan on Zenodo](https://doi.org/10.5281/zenodo.6578598)
+2. Set up your data directory structure (see `DATA_SETUP.md`)
+3. Update paths in `config.py` to point to your data location
+
 ## Quick Start
 
 ### Training a Model
@@ -187,14 +187,21 @@ Beyond traditional point-wise metrics (NSE, KGE), we evaluate:
 
 ## Citation
 
-If you use this code in your research, please cite:
+If you use this code in your research, please cite the accompanying preprint (or use the **Cite this repository** button on GitHub):
 
-```
+```bibtex
+@article{ruparell2026ensemble,
+  title   = {AI-generated ensemble river flow forecasting: Using rollout and an additional noise input to build ensemble forecasts},
+  author  = {Ruparell, Karan and Hunt, Kieran M. R. and Cloke, Hannah L. and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+  journal = {ESS Open Archive},
+  year    = {2026},
+  doi     = {10.22541/essoar.176798041.13131338/v2}
+}
 ```
 
 ## Contributing
 
-This code is provided for research reproducibility. For questions or issues, please open a GitHub issue or contact [your email].
+This code is provided for research reproducibility. For questions or issues, please open a GitHub issue or contact `k.ruparell2@pgr.reading.ac.uk`.
 
 ## License
 
@@ -208,6 +215,7 @@ MIT License - see LICENSE file for details
 
 ## Authors
 
+Karan Ruparell, Kieran M. R. Hunt, Hannah L. Cloke, Christel Prudhomme, Florian Pappenberger, and Matthew Chantry.
 
 ---
 
